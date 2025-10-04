@@ -2,6 +2,9 @@
 
 This repository demonstrates an autonomous customer support system built using a multi-agent framework. It leverages the **Group Chat** pattern and the **`AutoPattern`** to intelligently triage user queries to specialized agents.
 
+<img width="3840" height="3344" alt="Untitled diagram _ Mermaid Chart-2025-10-04-064330" src="https://github.com/user-attachments/assets/7be88305-2efb-4536-a18f-7478fbd86acc" />
+
+
 ## 🧠 The Workflow
 
 The system simulates a customer support team with specialized roles:
@@ -15,7 +18,7 @@ This setup ensures that the most qualified agent handles the user's request effi
 ## 🚀 Getting Started
 
 ### Prerequisites
-![Uploading Untitled diagram _ Mermaid Chart-2025-10-04-064330.png…]()
+
 
 * Python 3.10+
 * An API key for an LLM provider (e.g., OpenAI).
