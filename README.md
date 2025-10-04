@@ -5,7 +5,7 @@ This repository demonstrates an autonomous customer support system built using a
 ## 🧠 The Workflow
 
 The system simulates a customer support team with specialized roles:
-1.  **Triage Agent**: Analyzes the initial user query (e.g., "My laptop keeps shutting down randomly.") and decides if it is a technical issue or a general question.
+1.  **Triage Agent**: Analyzes the initial user query (e.g., "My laptop is crashing.") and decides if it is a technical issue or a general question.
 2.  **Group Chat Manager (AutoPattern)**: Orchestrates the conversation by automatically selecting the correct specialized agent based on the Triage Agent's analysis and the agents' descriptions.
 3.  **Tech Agent**: Handles technical problems (bugs, hardware issues).
 4.  **General Agent**: Handles non-technical inquiries (billing, account info, product details).
@@ -17,7 +17,7 @@ This setup ensures that the most qualified agent handles the user's request effi
 ### Prerequisites
 
 * Python 3.10+
-* An API key for an LLM provider (e.g., OpenAI, Azure OpenAI).
+* An API key for an LLM provider (e.g., OpenAI).
 
 ### 1. Setup Environment
 
