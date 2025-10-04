@@ -15,6 +15,7 @@ This setup ensures that the most qualified agent handles the user's request effi
 ## 🚀 Getting Started
 
 ### Prerequisites
+![Uploading Untitled diagram _ Mermaid Chart-2025-10-04-064330.png…]()
 
 * Python 3.10+
 * An API key for an LLM provider (e.g., OpenAI).
